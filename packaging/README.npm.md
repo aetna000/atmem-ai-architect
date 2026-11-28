@@ -5,7 +5,7 @@ Design an application, review requirements, generate project files, run local ch
 [Watch the demo →](https://x.com/AtMemAi/status/2119386028108910659)
 
 ```sh
-npx @atmem/architect@0.2.7
+npx @atmem/architect@0.2.8
 ```
 
 Use the pinned version above for a repeatable install. Release archives and checksums are available on GitHub.
@@ -15,7 +15,7 @@ Requires Node.js 22+. First run installs checksum-verified Python, Terraform, an
 For a persistent command:
 
 ```sh
-npm install -g @atmem/architect@0.2.7
+npm install -g @atmem/architect@0.2.8
 atmemai
 ```
 
@@ -51,6 +51,10 @@ Available cost estimates include explicit exclusions where prices or usage are m
 AtMem-owned code is Apache-2.0. Bundled third-party licences and notices are retained.
 
 Contact: [hello@atmem.ai](mailto:hello@atmem.ai) · [atmem.ai](https://atmem.ai)
+
+## Version 0.2.8
+
+Preview a project or module handoff in Delivery. Unzip the download and open `index.html` to read the work orders, diagrams, interface contracts, decisions and acceptance checks offline. The reader supports light, dark and print layouts.
 
 ## Version 0.2.7
 
