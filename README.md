@@ -11,17 +11,18 @@ Design architecture, capture requirements, generate project files, run local che
 
 Requires Node.js 22 or newer.
 
-**AtMem AI Architect 0.2.7**
+**AtMem AI Architect 0.2.8** exports a branded offline handoff for a project or module. Preview it in Delivery, or unzip the download and open `index.html`.
 
 ```sh
-npx @atmem/architect@0.2.7
+npm install -g @atmem/architect@0.2.8
+atmemai
 ```
 
 First run installs isolated Python and AtMem runtimes. Open the printed address and choose your model under **AI providers**.
 
-[Release download and checksum](https://github.com/aetna000/atmem-ai-architect/releases/tag/v0.2.7)
+[Release download and checksum](https://github.com/aetna000/atmem-ai-architect/releases/tag/v0.2.8)
 
-[Stable release notes](docs/releases/v0.2.7.md) · [Application test configuration](docs/architecture/configuring-application-tests.md) · [Installation and troubleshooting](docs/INSTALLATION.md) · [Package options](packaging/README.npm.md) · [npm package](https://www.npmjs.com/package/@atmem/architect)
+[Stable release notes](docs/releases/v0.2.8.md) · [Application test configuration](docs/architecture/configuring-application-tests.md) · [Installation and troubleshooting](docs/INSTALLATION.md) · [Package options](packaging/README.npm.md) · [npm package](https://www.npmjs.com/package/@atmem/architect)
 
 ## Workflow
 
